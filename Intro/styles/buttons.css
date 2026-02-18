@@ -1,0 +1,84 @@
+/*We can't see this but this is CSS which we can use to change how our HTML elements behave */
+/* This is a CSS Selector */
+/* The "." signifies that this is a class */
+.subscribe-button {
+    /* This are CSS properties */
+    background-color: rgb(200, 0, 0);
+    color: white;
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 2px;
+    cursor: pointer;
+    /* Puts some space on the right element from this element */
+    margin-right: 8px;
+
+    /* Modifying time it takes to transition a particular element */
+    transition: opacity 0.15s;
+    /* Align everything with the top not the text(default) */
+    vertical-align: top;
+}
+
+/* Applies in addition to others when we hover over the button */
+.subscribe-button:hover {
+    opacity: 0.7;
+}
+
+/* When we click on the button */
+.subscribe-button:active {
+    opacity: 0.5;
+}
+
+.join-button {
+    background-color: white;
+    color: rgb(30, 30, 197);
+    border-color: rgb(0, 140, 255);
+    border-style: solid;
+    border-width: 1px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 2px;
+    border-radius: 2px;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.join-button:hover {
+    background-color: rgb(30, 30, 197);
+    color: white;
+}
+
+.join-button:active {
+    opacity: 0.7;
+}
+
+.tweet-button {
+    background-color: rgb(0, 153, 255);
+    color: white;
+    border: none;
+    /* Don't use height width. Use padding 
+        height: 36px;
+        width: 75px; */
+    /* To get rounded put the border-radius to half of the smaller of height or width  */
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 2px;
+    border-radius: 18px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: box-shadow 0.15s;
+}
+
+.tweet-button:hover {
+    /* "a" in rgba for opacity */
+    /* horizontal position, the vertical position and the blurr */
+    box-shadow: -5px 5px 10px rgba(0, 0, 0, 0.15);
+}

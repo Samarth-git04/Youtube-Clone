@@ -1,0 +1,44 @@
+.sidebar {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    /* Equal to the header */
+    top: 55px;
+    background-color: white;
+    width: 72px;
+    z-index: 200;
+    padding-top: 5px;
+}
+
+.sidebar-link {
+    height: 74px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* These 2 are dependent on flex-direction value 
+    on what they affect. If flex-direction: row; 
+    then justify-content works horizontally and 
+    align-items works vertically but with 
+    flex-direction: column; their roles are reversed */
+    flex-direction: column;
+}
+
+.sidebar-link:hover {
+    background-color: rgb(224, 224, 224);
+    cursor: pointer;
+}
+
+/* There are a lot of selectors not just "." 
+or the "name" of the element */
+/* This is an example of an advanced selector */
+/* The space tells us to target all images inside .sidebar-link only */
+.sidebar-link img {
+    height: 24px;
+    margin-bottom: 4px;
+}
+
+.sidebar-link div {
+    font-family: Roboto, Arial;
+    font-size: 10px;
+
+}
